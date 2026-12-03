@@ -139,11 +139,6 @@ Sources: the ISIMIP3 database (commit `1868644`), the ISIMIP4 contributions coll
 protocol ([isimip-protocol-4](https://github.com/ISI-MIP/isimip-protocol-4), `lake_site` definitions).
 Python 3 with numpy, pandas, PyYAML, matplotlib and cartopy.
 
-## Restricted data
-
-Lake Bosumtwi's ISIMIP4 contribution (monthly profiles 2018-2020 and a hypsometry) is restricted to the ISIMIP
-lake-sector modellers and is not published here; the lake is included with its public ISIMIP3 data.
-
 ## Using the data
 
 Please cite the data providers' references ([docs/PROVIDERS.md](docs/PROVIDERS.md)) and this repository
