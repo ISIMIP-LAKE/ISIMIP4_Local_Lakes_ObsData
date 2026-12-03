@@ -39,7 +39,7 @@
 | Kinneret | `kinneret` | IL-Kin | Lake Kinneret | Israel | lake | 32.82 | 35.58 | 45.0 | 2011-01-02 – 2015-12-31 | 1,140 | 3,896 | 0 | 43 | I3 d | [png](../figures/lakes/kinneret.png) |
 | Kivu | `kivu` | RW-Kiv | Lake Kivu | Rwanda/DR Congo | lake | -1.73 | 29.24 | 485.0 | 2002-02-13 – 2014-06-04 | 211 | 91 | 0 | 484 | I3 d | [png](../figures/lakes/kivu.png) |
 | Klicava | `klicava` | CZ-Kli | Klicava Reservoir | Czechia | reservoir | 50.07 | 13.93 | 35.0 | 2000-01-01 – 2022-07-20 | 8,237 | 116 | 0 | 371 | I3 d | [png](../figures/lakes/klicava.png) |
-| Kuivajarvi | `kuivajarvi` | FI-Kui | Lake Kuivajarvi | Finland | lake | 60.47 | 23.51 | 13.2 | 2013-01-01 – 2017-12-18 | 1,790 | 16 | 5 | 5 | I3 s | [png](../figures/lakes/kuivajarvi.png) |
+| Kuivajarvi | `kuivajarvi` | FI-Kui | Lake Kuivajarvi | Finland | lake | 61.85 | 24.28 | 13.2 | 2013-01-01 – 2017-12-18 | 1,790 | 16 | 5 | 5 | I3 s | [png](../figures/lakes/kuivajarvi.png) |
 | Langtjern | `langtjern` | NO-Lan | Lake Langtjern | Norway | lake | 60.37 | 9.73 | 12.0 | 2010-05-27 – 2014-03-10 | 1,360 | 6 | 0 | 10 | I3 d | [png](../figures/lakes/langtjern.png) |
 | Laramie | `laramie` | US-Lar | Laramie Lake | USA | lake | 40.62 | -105.84 | 6.4 | 2015-07-13 – 2017-05-10 | 7 | 33 | 0 | 8 | I3 d | [png](../figures/lakes/laramie.png) |
 | LowerLakeZurich | `lower-zurich` | CH-Low | Lower Lake Zurich | Switzerland | lake | 47.28 | 8.58 | 136.0 | 1902-01-09 – 2022-05-04 | 547 | 45 | 0 | 29 | I3 d, I4 | [png](../figures/lakes/lower-zurich.png) |
@@ -50,7 +50,7 @@
 | MtBold | `mt-bold` | AU-MtB | Mt Bold | Australia | reservoir | -35.12 | 138.71 | 45.4 | 2006-10-06 – 2015-07-03 | 962 | 250 | 6 | 90 | I3 s | [png](../figures/lakes/mt-bold.png) |
 | Muggelsee | `mueggelsee` | DE-Mug | Lake Müggelsee | Germany | lake | 52.43 | 13.65 | 7.7 | 2008-03-07 – 2018-02-06 | 2,880 | 11 | 11 | 19 | I3 s | [png](../figures/lakes/mueggelsee.png) |
 | Murten | `murten` | CH-MUR | Lake Murten | Switzerland | lake | 46.93 | 7.08 | 45.0 | 2001-01-17 – 2021-12-15 | 251 | 13 | 0 | 7 | I3 d | [png](../figures/lakes/murten.png) |
-| Neuchatel | `neuchatel` | CH-Neu | Lake Neuchâtel | Switzerland | lake | 46.54 | 6.52 | 152.0 | 1963-04-30 – 2013-12-12 | 367 | 11 | 0 | 18 | I3 d | [png](../figures/lakes/neuchatel.png) |
+| Neuchatel | `neuchatel` | CH-Neu | Lake Neuchâtel | Switzerland | lake | 46.90 | 6.84 | 152.0 | 1963-04-30 – 2013-12-12 | 367 | 11 | 0 | 18 | I3 d | [png](../figures/lakes/neuchatel.png) |
 | Ngoring | `ngoring` | CN-Ngo | Ngoring | China | lake | 34.90 | 97.70 | 30.7 | 2015-09-22 – 2016-09-04 | 349 | 16 | 0 | 11 | I3 d | [png](../figures/lakes/ngoring.png) |
 | NohipaloMustjarv | `nohipalo-mustjaerv` | EE-NoM | Lake Nohipalo Mustjärv | Estonia | lake | 57.93 | 27.34 | 8.9 | 2015-11-17 – 2017-10-19 | 703 | 7 | 3 | 10 | I3 s | [png](../figures/lakes/nohipalo-mustjaerv.png) |
 | NohipaloValgejarv | `nohipalo-valgejaerv` | EE-NoV | Lake Nohipalo Valgejärv | Estonia | lake | 57.94 | 27.35 | 12.5 | 2015-11-17 – 2017-10-19 | 697 | 9 | 3 | 13 | I3 s | [png](../figures/lakes/nohipalo-valgejaerv.png) |
@@ -65,7 +65,7 @@
 | Scharmutzel | `scharmutzelsee` | DE-Scharmutzel | Lake Scharmützelsee | Germany | lake | 52.25 | 14.05 | 29.0 | 2019-08-09 – 2022-06-29 | 1,055 | 10 | 4 | 33 | I3 s | [png](../figures/lakes/scharmutzelsee.png) |
 | Sparkling | `sparkling` | US-Spa | Sparkling Lake | USA | lake | 46.01 | -89.70 | 20.0 | 1981-06-04 – 2016-11-16 | 6,056 | 43 | 28 | 20 | I3 d, I3 s | [png](../figures/lakes/sparkling.png) |
 | Stechlin | `stechlin` | DE-Ste | Lake Stechlin | Germany | lake | 53.17 | 13.03 | 69.5 | 1996-02-14 – 2017-12-13 | 370 | 114 | 0 | 141 | I3 d | [png](../figures/lakes/stechlin.png) |
-| Sunapee | `sunapee` | US-Sun | Lake Sunapee | USA | lake | 43.23 | -72.50 | 34.0 | 1986-07-03 – 2013-10-16 | 1,368 | 61 | 7 | 70 | I3 d, I3 s | [png](../figures/lakes/sunapee.png) |
+| Sunapee | `sunapee` | US-Sun | Lake Sunapee | USA | lake | 43.38 | -72.05 | 34.0 | 1986-07-03 – 2013-10-16 | 1,368 | 61 | 7 | 70 | I3 d, I3 s | [png](../figures/lakes/sunapee.png) |
 | Tahoe | `tahoe` | US-Tah | Lake Tahoe | USA | reservoir | 39.09 | -120.03 | 501.0 | 2012-05-15 – 2018-10-17 | 78 | 65,130 | 0 | 489 | I3 d | [png](../figures/lakes/tahoe.png) |
 | Taihu | `taihu` | CN-Taihu | Lake Taihu | China | lake | 31.24 | 120.17 | 4.8 | 1991-10-15 – 2006-12-15 | 178 | 1 | 0 | 11 | I3 d | [png](../figures/lakes/taihu.png) |
 | Tarawera | `tarawera` | NZ-Tar | Lake Tarawera | New Zealand | lake | -38.21 | 176.43 | 87.5 | 1996-11-07 – 2016-06-15 | 186 | 84 | 0 | 10 | I3 d | [png](../figures/lakes/tarawera.png) |

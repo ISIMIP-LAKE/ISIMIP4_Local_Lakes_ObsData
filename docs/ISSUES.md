@@ -24,6 +24,21 @@ take them into account, and tell the ISIMIP lake sector coordination if you can 
 | Lake Stechlin | area 2.23 km² | hypsometry 4.23 km² (the lake is ~4.3 km²) |
 | Ekoln, Alqueva, Kilpisjärvi, Kuivajärvi, Wingra | maximum depth 28-68 % greater than the deepest hypsometry level | hypsometry or sheet to be checked |
 | Lake Bosumtwi | protocol coordinates 6.3, +1.25 | the lake is at 6.50, −1.41 (`metadata/lakes.csv` has the correct values) |
+| Lake Kuivajärvi | protocol coordinates 60.47, 23.51 | ~160 km south-west of the lake; the lake (Hyytiälä) is at 61.85, 24.28 (`metadata/lakes.csv` has the correct values) |
+| Lake Neuchâtel | protocol coordinates 46.54, 6.52 | on the Lake Geneva shore; the lake is at 46.90, 6.84 (`metadata/lakes.csv` has the correct values) |
+| Lake Sunapee | protocol coordinates 43.23, −72.50 | ~40 km west of the lake; the lake is at 43.38, −72.05 (`metadata/lakes.csv` has the correct values) |
+
+## Coordinates that do not fall on the lake
+
+Rounded to 0.1° or 0.01°, the protocol point of these lakes lies outside the lake (checked against HydroLAKES
+v1.0 polygons). They are left as they are; the coordinates of the sampling station would resolve them.
+
+| Lake | Protocol coordinates | Nearest lake polygon |
+|---|---|---|
+| Lake Feeagh | 53.90, −9.50 | 2.8 km away, and of a different size (0.14 km² vs 3.9 km²) |
+| Lake Vendyurskoe | 62.10, 33.10 | 2.9 km away (4.0 km² vs 10.4 km²) |
+| Rappbode pre-dam | 51.71, 10.80 | 1.5 km away (2.3 km² vs 0.24 km²) |
+| Lake Bryrup | 56.02, 9.52 | 1.2 km away (0.13 km² vs 0.37 km²) |
 
 ## Observations deeper than the hypsometry
 

@@ -28,6 +28,9 @@ commit `1868644`, 5 January 2023) and the ISIMIP4 delivery collected by the ISIM
 | Loggers frozen into the ice: temperatures down to −22 °C | 14 | values below −0.5 °C removed (20,924 values; 99 % in seven lakes with under-ice loggers) |
 | Several rows for the same time and depth | 17 | averaged (`N` in the daily files counts the values behind each daily value) |
 | Coordinates of Bosumtwi in the protocol: 6.3, **+1.25** (east of Accra, ~300 km off) | Bosumtwi | 6.50, −1.41 in `metadata/lakes.csv` |
+| Coordinates of Kuivajärvi in the protocol: 60.47, 23.51 (~160 km south-west of the lake; no lake of this size there). The lake of the University of Helsinki is Kuivajärvi at Hyytiälä: HydroLAKES 1273488, 0.62 km², mean depth 6.1 m (sheet: 0.62 km², 6.3 m) | Kuivajärvi | 61.85, 24.28 in `metadata/lakes.csv` (inside the HydroLAKES polygon) |
+| Coordinates of Neuchâtel in the protocol: 46.54, 6.52 (on the Lake Geneva shore near Lausanne, ~47 km off) | Neuchâtel | 46.90, 6.84 in `metadata/lakes.csv` (inside the HydroLAKES polygon 1249) |
+| Coordinates of Sunapee in the protocol: 43.23, −72.50 (~40 km west of the lake; no lake within 5 km) | Sunapee | 43.38, −72.05 in `metadata/lakes.csv` (inside the HydroLAKES polygon 9068) |
 
 ## 2. Rules applied to every file
 

@@ -44,6 +44,18 @@ LAKE_RANGE = {"Bosumtwi": (24.0, 33.0, "temperature = depth entries (depth typed
 # 1,607.9 ha = 16,079,000 m2; sheet 15.65 km2); depths and shape are consistent (mean depth 15.1 vs 14.6 m)
 HYPSO_AREA_FACTOR = {"Trout": (0.1, "areas ten times too large (decimal shift: 160,790,000 m2 at the surface vs "
                                     "16,079,000 m2 = 1,607.9 ha, NTL-LTER); all areas divided by 10")}
+# Protocol coordinates that are not on the lake -> point inside the lake, with the evidence (docs/CORRECTIONS.md).
+# Points for Kuivajarvi, Neuchatel and Sunapee: inside the HydroLAKES v1.0 polygon of the lake (not the sampling station).
+COORD_FIX = {
+    "Bosumtwi": (6.5, -1.41, "protocol lat 6.3, lon 1.25 (longitude sign wrong, ~300 km east of the lake); corrected to 6.5, -1.41"),
+    "Kuivajarvi": (61.85, 24.28, "protocol lat 60.47, lon 23.51 (~160 km south-west of the lake, no lake of this size there); "
+                                 "corrected to 61.85, 24.28 (Kuivajarvi at Hyytiala, University of Helsinki; HydroLAKES 1273488: "
+                                 "0.62 km2, mean depth 6.1 m; sheet 0.62 km2, 6.3 m)"),
+    "Neuchatel": (46.90, 6.84, "protocol lat 46.54, lon 6.52 (on the Lake Geneva shore near Lausanne, ~47 km from the lake); "
+                               "corrected to 46.90, 6.84 (inside Lake Neuchatel, HydroLAKES 1249)"),
+    "Sunapee": (43.38, -72.05, "protocol lat 43.23, lon -72.50 (~40 km west of the lake, no lake within 5 km); "
+                               "corrected to 43.38, -72.05 (inside Lake Sunapee, HydroLAKES 9068)"),
+}
 # ISIMIP3 files filed under another lake (folder, file pattern) -> lake they belong to, with the evidence
 REASSIGN = [
     ("Zurich", "*Temp*.csv", "LowerLakeZurich",
@@ -367,9 +379,8 @@ def main(a):
         pick = lambda kc, ks: num(c[kc]) if c is not None and pd.notna(num(c[kc])) else num(sh[ks])
         lat, lon = p["lat"], p["lon"]
         coord_note = ""
-        if lake == "Bosumtwi":
-            lat, lon = 6.5, -1.41
-            coord_note = "protocol lat 6.3, lon 1.25 (longitude sign wrong, ~300 km east of the lake); corrected to 6.5, -1.41"
+        if lake in COORD_FIX:
+            lat, lon, coord_note = COORD_FIX[lake]
         z = dd.z
         meta_rows.append({
             "lake_folder": lake, "lake_site": site, "included": True, "site_id": sid, "name": p["title"],

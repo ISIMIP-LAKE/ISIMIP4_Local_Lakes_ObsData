@@ -116,7 +116,7 @@ Missing values are not written: every row holds a measured value.
 ### `metadata/lakes.csv`
 
 Identifiers (`lake_folder`, `lake_site`, `site_id`, `name`), `type`, `country`, `lat`, `lon` (protocol values;
-Bosumtwi corrected, `coord_note`); from the coordination sheet: `elevation_m`, `mean_depth_m`, `max_depth_m`,
+Bosumtwi, Kuivajärvi, Neuchâtel and Sunapee corrected, `coord_note`); from the coordination sheet: `elevation_m`, `mean_depth_m`, `max_depth_m`,
 `area_km2`, `watershed_area_km2`, `trophic_state`, `human_impacts`, `secchi_m`, `light_extinction_m-1`,
 `institute`, `reference`; computed from the files: `temp_first`, `temp_last`, `temp_days`, `temp_values_daily`,
 `temp_depths`, `temp_depth_min`, `temp_depth_max`, `subdaily_years`, `hypsometry_levels`,
